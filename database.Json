@@ -1,0 +1,288 @@
+{
+  "ususarios": [
+    {
+      "id": 1,
+      "nombre": "Juan Pérez",
+      "correo": "juan.perez@email.com",
+      "contraseña": "pass1234"
+    },
+    {
+      "id": 2,
+      "nombre": "Ana Gómez",
+      "correo": "ana.gomez@email.com",
+      "contraseña": "ana2025"
+    },
+    {
+      "id": 3,
+      "nombre": "Luis Torres",
+      "correo": "luis.torres@email.com",
+      "contraseña": "luispass"
+    },
+    {
+      "id": 4,
+      "nombre": "María Ruiz",
+      "correo": "maria.ruiz@email.com",
+      "contraseña": "maria456"
+    },
+    {
+      "id": 5,
+      "nombre": "Carlos Díaz",
+      "correo": "carlos.diaz@email.com",
+      "contraseña": "cdiaz789"
+    },
+    {
+      "id": 6,
+      "nombre": "Lucía Fernández",
+      "correo": "lucia.fernandez@email.com",
+      "contraseña": "lucia321"
+    },
+    {
+      "id": 7,
+      "nombre": "Pedro Sánchez",
+      "correo": "pedro.sanchez@email.com",
+      "contraseña": "pedro654"
+    },
+    {
+      "id": 8,
+      "nombre": "Sofía Castro",
+      "correo": "sofia.castro@email.com",
+      "contraseña": "sofia987"
+    },
+    {
+      "id": 9,
+      "nombre": "Miguel López",
+      "correo": "miguel.lopez@email.com",
+      "contraseña": "miguel111"
+    },
+    {
+      "id": 10,
+      "nombre": "Elena Morales",
+      "correo": "elena.morales@email.com",
+      "contraseña": "elena222"
+    }
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Laptop",
+      "descripocion": "Laptop 15 pulgadas",
+      "precio": 1200,
+      "calidad": "Alta"
+    },
+    {
+      "id": 2,
+      "nombre": "Mouse",
+      "descripocion": "Mouse inalámbrico",
+      "precio": 25,
+      "calidad": "Media"
+    },
+    {
+      "id": 3,
+      "nombre": "Teclado",
+      "descripocion": "Teclado mecánico",
+      "precio": 80,
+      "calidad": "Alta"
+    },
+    {
+      "id": 4,
+      "nombre": "Monitor",
+      "descripocion": "Monitor 24 pulgadas",
+      "precio": 200,
+      "calidad": "Alta"
+    },
+    {
+      "id": 5,
+      "nombre": "Impresora",
+      "descripocion": "Impresora multifunción",
+      "precio": 150,
+      "calidad": "Media"
+    },
+    {
+      "id": 6,
+      "nombre": "Tablet",
+      "descripocion": "Tablet 10 pulgadas",
+      "precio": 300,
+      "calidad": "Alta"
+    },
+    {
+      "id": 7,
+      "nombre": "Auriculares",
+      "descripocion": "Auriculares bluetooth",
+      "precio": 60,
+      "calidad": "Media"
+    },
+    {
+      "id": 8,
+      "nombre": "Cámara",
+      "descripocion": "Cámara digital",
+      "precio": 400,
+      "calidad": "Alta"
+    },
+    {
+      "id": 9,
+      "nombre": "Altavoz",
+      "descripocion": "Altavoz portátil",
+      "precio": 45,
+      "calidad": "Media"
+    },
+    {
+      "id": 10,
+      "nombre": "Smartwatch",
+      "descripocion": "Reloj inteligente",
+      "precio": 120,
+      "calidad": "Alta"
+    },
+    {
+      "id": 11,
+      "nombre": "Disco Duro",
+      "descripocion": "Disco duro externo 1TB",
+      "precio": 70,
+      "calidad": "Alta"
+    },
+    {
+      "id": 12,
+      "nombre": "Memoria USB",
+      "descripocion": "USB 64GB",
+      "precio": 15,
+      "calidad": "Media"
+    },
+    {
+      "id": 13,
+      "nombre": "Proyector",
+      "descripocion": "Proyector HD",
+      "precio": 250,
+      "calidad": "Alta"
+    },
+    {
+      "id": 14,
+      "nombre": "Router",
+      "descripocion": "Router WiFi",
+      "precio": 55,
+      "calidad": "Media"
+    },
+    {
+      "id": 15,
+      "nombre": "Webcam",
+      "descripocion": "Webcam HD",
+      "precio": 35,
+      "calidad": "Media"
+    },
+    {
+      "id": 16,
+      "nombre": "Microfono",
+      "descripocion": "Micrófono profesional",
+      "precio": 90,
+      "calidad": "Alta"
+    },
+    {
+      "id": 17,
+      "nombre": "Silla",
+      "descripocion": "Silla ergonómica",
+      "precio": 180,
+      "calidad": "Alta"
+    },
+    {
+      "id": 18,
+      "nombre": "Cargador",
+      "descripocion": "Cargador universal",
+      "precio": 20,
+      "calidad": "Media"
+    },
+    {
+      "id": 19,
+      "nombre": "Cable HDMI",
+      "descripocion": "Cable HDMI 2m",
+      "precio": 10,
+      "calidad": "Media"
+    },
+    {
+      "id": 20,
+      "nombre": "Fuente de poder",
+      "descripocion": "Fuente 600W",
+      "precio": 65,
+      "calidad": "Alta"
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Andrea Ríos",
+      "teléfono": "3001234567",
+      "direccion": "Calle 10 #12-34",
+      "bario": "Centro",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 2,
+      "nombre": "Jorge Martínez",
+      "teléfono": "3102345678",
+      "direccion": "Carrera 5 #45-67",
+      "bario": "Chapinero",
+      "ciudad": "Bogotá"
+    },
+    {
+      "id": 3,
+      "nombre": "Paula Herrera",
+      "teléfono": "3203456789",
+      "direccion": "Calle 20 #30-40",
+      "bario": "Laureles",
+      "ciudad": "Medellín"
+    },
+    {
+      "id": 4,
+      "nombre": "Camilo Vargas",
+      "teléfono": "3004567890",
+      "direccion": "Carrera 8 #15-20",
+      "bario": "El Poblado",
+      "ciudad": "Medellín"
+    },
+    {
+      "id": 5,
+      "nombre": "Sandra López",
+      "teléfono": "3115678901",
+      "direccion": "Calle 50 #60-70",
+      "bario": "San Fernando",
+      "ciudad": "Cali"
+    },
+    {
+      "id": 6,
+      "nombre": "Ricardo Gómez",
+      "teléfono": "3126789012",
+      "direccion": "Carrera 12 #34-56",
+      "bario": "Granada",
+      "ciudad": "Cali"
+    },
+    {
+      "id": 7,
+      "nombre": "Valentina Torres",
+      "teléfono": "3137890123",
+      "direccion": "Calle 15 #25-35",
+      "bario": "Centro",
+      "ciudad": "Barranquilla"
+    },
+    {
+      "id": 8,
+      "nombre": "Esteban Castro",
+      "teléfono": "3148901234",
+      "direccion": "Carrera 7 #10-15",
+      "bario": "El Prado",
+      "ciudad": "Barranquilla"
+    },
+    {
+      "id": 9,
+      "nombre": "Diana Ramírez",
+      "teléfono": "3159012345",
+      "direccion": "Calle 100 #20-30",
+      "bario": "El Rodadero",
+      "ciudad": "Santa Marta"
+    },
+    {
+      "id": 10,
+      "nombre": "Felipe Mendoza",
+      "teléfono": "3160123456",
+      "direccion": "Carrera 3 #5-10",
+      "bario": "Centro",
+      "ciudad": "Cartagena"
+    }
+  ]
+}
